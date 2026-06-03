@@ -1,0 +1,18 @@
+# Python bytecode cache (auto-regenerated)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Runtime usage/cost DB (auto-created on startup; default ./gateway.db)
+*.db
+*.db-*
+*.log
+*.pid
+
+# Local config — copy from the .example templates, never commit
+.env
+keys.yaml
+
+# Local Claude/Codex session settings
+.claude/settings.local.json

@@ -1,0 +1,17 @@
+# Gateway key registry — copy to keys.yaml and edit.
+#
+# These keys gate access to the gateway and label requests for usage
+# attribution. They are NOT Anthropic API keys — the backend authenticates via
+# the local `claude` CLI's own login (your subscription).
+#
+# Agents send the key as `x-api-key: <key>` (the Anthropic SDK does this when
+# you set its api_key). Leave this file absent or with no entries to run the
+# gateway open (dev mode; callers attributed to "anonymous").
+keys:
+  - key: "gw-openclaw-7f3c9b2e"
+    name: "openclaw"
+    enabled: true
+
+  - key: "gw-agent-beta-2a1d5e8f"
+    name: "agent-beta"
+    enabled: true
